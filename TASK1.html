@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Webpage</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, purple, royalblue);
+      color: black;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 20px;
+      color: white;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      max-width: 600px;
+      margin: auto;
+      padding: 30px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid royalblue;
+      margin: 20px 0;
+      transition: transform 0.3s ease;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    img:hover {
+      transform: scale(1.1);
+    }
+
+    h1 {
+      font-size: 26px;
+      color: royalblue;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: dimgray;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 15px;
+      background-color: black;
+      color: white;
+      font-size: 14px;
+      border-top: 2px solid royalblue;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    🌟 Welcome to My World 🌟
+  </header>
+
+  <div class="card">
+    <h1>SANDHYA KUMARI</h1>
+    <img src="images/sandhya.jpg" alt="My Photo">
+    <p>
+      Hi, I’m <b>Sandhya</b> — a B.Tech final-year student passionate about 
+      <span style="color:purple;font-weight:600;">Web Development,Front End Development</span>, 
+      <span style="color:royalblue;font-weight:600;">Artificial Intelligence</span>, 
+      and solving real-world problems with technology.  
+      <br><br>
+      I love designing creative projects, learning new things, and sharing ideas 
+      that inspire others. 🚀
+    </p>
+  </div>
+
+  <footer>
+    &copy; nukapangusandhya@gmail.com
+  </footer>
+
+</body>
+</html>
